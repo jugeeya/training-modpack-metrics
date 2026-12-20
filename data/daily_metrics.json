@@ -11608,5 +11608,11 @@
     "num_devices": 1038,
     "num_sessions": 4565,
     "num_events": 4565
+  },
+  {
+    "date": "2026-12-19",
+    "num_devices": 900,
+    "num_sessions": 4305,
+    "num_events": 4305
   }
 ]
